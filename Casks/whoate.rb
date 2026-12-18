@@ -1,11 +1,11 @@
 cask "whoate" do
-  version "0.1.0"
-  sha256 "f3794beddcea216ac3e809b1feb3602938a8c27674f5196cce9ae173e6bfbda1"
+  version "0.1.2"
+  sha256 "aa5228e7130a309e3400398639a2671bab3e5c67c13e9672e4bf59e6500be9f7"
 
   url "https://github.com/ZhenningLang/whoate/releases/download/v#{version}/whoate-v#{version}-macos-arm64-app.zip"
   name "whoate"
   desc "Menu bar app showing which session, pane or app owns memory and CPU"
-  homepage "https://zhenninglang.github.io/whoate/"
+  homepage "https://whoate.dev/"
 
   depends_on arch: :arm64
   depends_on macos: :sonoma

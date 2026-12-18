@@ -1,8 +1,8 @@
 class Whoate < Formula
   desc "Show which session, pane or app owns the processes eating memory and CPU"
-  homepage "https://zhenninglang.github.io/whoate/"
-  url "https://github.com/ZhenningLang/whoate/releases/download/v0.1.0/whoate-v0.1.0-aarch64-apple-darwin.tar.gz"
-  sha256 "df2ae69c505dd3895dfa097afc7b72d7a12d16b0f68185110a0371f4b4da3d7f"
+  homepage "https://whoate.dev/"
+  url "https://github.com/ZhenningLang/whoate/releases/download/v0.1.2/whoate-v0.1.2-aarch64-apple-darwin.tar.gz"
+  sha256 "c49bdabba760bfc6bf6c68909860fb874ede0daeaa3ab3c061809b5a015cc172"
   license "MIT"
 
   depends_on arch: :arm64
